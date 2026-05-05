@@ -1,0 +1,19 @@
+Riley Okafor
+Lagos, Nigeria · riley.okafor@example.com
+
+SUMMARY
+Full-stack engineer with 6 years of experience. Equal split between
+React frontends and Node/Python backends. Strong product sense.
+
+SKILLS: typescript, react, node, python, postgres, redis, aws, docker
+
+EXPERIENCE
+Senior Engineer — Flutterwave (2021 - Present)
+- Owned the merchant-onboarding flow (React + Python).
+- Wrote the team's first integration-test framework.
+
+Engineer — Andela (2018 - 2021)
+- Various client projects, mostly Node + React.
+
+EDUCATION
+B.S. Computer Science, Covenant University (2018)

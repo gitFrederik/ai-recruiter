@@ -1,0 +1,47 @@
+org_id: demo
+role_id: senior-backend
+title: Senior Backend Engineer
+seniority: senior
+department: engineering
+description: |
+  We're hiring a senior backend engineer to own our payments microservices stack.
+  The role spans system design, code review, and on-call. We deploy to Kubernetes
+  on AWS, primarily Python and Go, with Postgres and Kafka as the core data plane.
+responsibilities:
+  - Design and ship low-latency, high-throughput services for payments and ledger flows
+  - Lead incident response for shared services on a rotating on-call
+  - Mentor mid-level engineers; raise the codebase's testing and review bar
+  - Partner with platform / infra on capacity planning and SLOs
+nice_to_have_skills:
+  - kafka
+  - terraform
+  - opentelemetry
+  - postgres
+hard_filter:
+  must_have_skills: [python]
+  min_years_experience: 5
+  allowed_locations: []
+  allowed_visa_status: []
+rubric:
+  - name: skill_match
+    description: Depth of overlap with required + nice-to-have skill stack.
+    weight: 1.5
+    scorer: skill_match
+  - name: experience_depth
+    description: Total years and seniority of relevant backend / distributed-systems work.
+    weight: 1.0
+    scorer: experience_depth
+  - name: domain_relevance
+    description: Direct experience in payments, fintech, or transactional systems.
+    weight: 1.0
+    scorer: domain_relevance
+  - name: trajectory
+    description: Career progression — title growth, scope expansion, ownership.
+    weight: 0.75
+    scorer: trajectory
+  - name: signals
+    description: Non-obvious positive signals (OSS, talks, papers, awards, leadership).
+    weight: 0.5
+    scorer: signals
+metadata:
+  business_unit: payments

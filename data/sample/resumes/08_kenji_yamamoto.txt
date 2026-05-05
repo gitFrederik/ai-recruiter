@@ -1,0 +1,22 @@
+Kenji Yamamoto
+Tokyo, Japan · kenji.y@example.com
+
+SUMMARY
+Senior backend engineer with 10 years of experience. Last 6 at a Japanese
+megabank's digital platform unit; specialized in high-availability transactional systems.
+
+SKILLS: python, scala, postgres, kafka, kubernetes, gcp, terraform
+
+EXPERIENCE
+Senior Engineer — Mizuho Digital Innovations (2018 - Present)
+- Lead engineer for the mobile-banking transactions API. Handles 400M tx/year.
+- Drove migration from on-prem VMs to GCP / GKE; cut infra cost by 22%.
+
+Engineer — LINE (2014 - 2018)
+- Built parts of the LINE Pay merchant settlement system (Scala).
+
+EDUCATION
+B.E. Information Engineering, Kyoto University (2014)
+
+LANGUAGES
+- Japanese (native), English (business), Mandarin (conversational)

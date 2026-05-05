@@ -1,0 +1,20 @@
+Lin Wei
+Singapore · lin.wei@example.com
+
+SUMMARY
+Recent grad. 2 years of experience as a backend engineer at a logistics startup.
+Strong CS fundamentals (ACM ICPC regionals); eager to grow.
+
+SKILLS: python, go, postgres, redis, docker, aws
+
+EXPERIENCE
+Backend Engineer — Ninja Van (2023 - Present)
+- Built the dispatch-routing service (Go + Postgres). Cut route-computation time by 30%.
+- Wrote the test harness the team uses for load testing.
+
+Software Engineering Intern — Grab (Summer 2022)
+- Internal tool for ops team — basic CRUD with FastAPI.
+
+EDUCATION
+B.S. Computer Science, NUS (2023)
+- ACM ICPC SE Asia Regionals: 4th place team (2022)

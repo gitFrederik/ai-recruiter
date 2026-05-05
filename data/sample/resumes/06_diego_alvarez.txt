@@ -1,0 +1,26 @@
+Diego Alvarez
+Buenos Aires, Argentina · diego.alvarez@example.com
+
+SUMMARY
+Backend engineer with 8 years of experience. Last 4 years at a Latin
+American payments startup; took the company from 0 to processing $1.2B/yr in TPV.
+
+SKILLS: python, django, fastapi, postgres, redis, kubernetes, terraform, kafka
+
+EXPERIENCE
+Tech Lead — Pomelo (2020 - Present)
+- Owned the issuing-processor service. Took it from prototype to processing
+  $1.2B/yr across 7 countries.
+- Designed the multi-tenant authorization flow used by 80+ fintech customers.
+
+Senior Engineer — MercadoLibre (2017 - 2020)
+- Built the seller-payouts service. 99.97% uptime over 30 months.
+
+Engineer — Globant (2015 - 2017)
+- Various client projects (Python + Django).
+
+EDUCATION
+B.S. Computer Engineering, ITBA (2015)
+
+OPEN SOURCE
+- Contributor to the `django-tenants` project (200+ commits).

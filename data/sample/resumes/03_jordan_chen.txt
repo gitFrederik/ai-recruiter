@@ -1,0 +1,19 @@
+Jordan Chen
+Brooklyn, NY · jordan.chen@example.com
+
+SUMMARY
+Frontend engineer with 6 years of experience in React and TypeScript.
+Looking to break into the backend side of things.
+
+SKILLS: typescript, react, next.js, node, graphql, postgres, python
+
+EXPERIENCE
+Senior Frontend Engineer — Notion (2021 - Present)
+- Owned the public marketing site rewrite. Cut LCP from 2.4s to 0.9s.
+- Led adoption of an a11y test suite; pushed coverage from 0 to 84%.
+
+Frontend Engineer — Datadog (2018 - 2021)
+- Built the dashboard customization UI (React, Redux).
+
+EDUCATION
+B.A. Cognitive Science, Brown University (2017)

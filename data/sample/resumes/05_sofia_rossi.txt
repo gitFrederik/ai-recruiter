@@ -1,0 +1,18 @@
+Sofia Rossi
+Berlin, Germany · sofia.rossi@example.com
+
+SUMMARY
+ML engineer with 5 years of experience. Built recommendation systems at
+two e-commerce companies; some Python backend work but no distributed-systems depth.
+
+SKILLS: python, pytorch, sklearn, fastapi, postgres, airflow
+
+EXPERIENCE
+ML Engineer — Zalando (2020 - Present)
+- Owned the on-site recommendation system (PyTorch + FastAPI). +6.2% CTR uplift.
+
+Data Scientist — N26 (2019 - 2020)
+- Churn prediction modelling. Wrote the feature pipeline in Airflow.
+
+EDUCATION
+M.S. Statistics, ETH Zurich (2019)

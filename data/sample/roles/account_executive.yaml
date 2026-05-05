@@ -1,0 +1,46 @@
+org_id: demo
+role_id: account-executive
+title: Enterprise Account Executive
+seniority: senior
+department: sales
+description: |
+  Closing role on the enterprise sales team. Owns the full cycle from qualified
+  opportunity to signed contract for $250K-$2M ACV deals in financial services.
+responsibilities:
+  - Run enterprise sales cycles end-to-end (discovery → close → expansion)
+  - Build multi-threaded relationships with VP+ buyers
+  - Partner with SEs on technical demos and pilot scoping
+  - Forecast accurately within 10% of plan
+nice_to_have_skills:
+  - salesforce
+  - meddpicc
+  - command of the message
+  - challenger
+hard_filter:
+  must_have_skills: [enterprise sales]
+  min_years_experience: 5
+  allowed_locations: []
+  allowed_visa_status: []
+rubric:
+  - name: skill_match
+    description: Sales methodology, tooling, and process fluency.
+    weight: 1.0
+    scorer: skill_match
+  - name: experience_depth
+    description: Tenure in enterprise SaaS / fintech sales with full-cycle ownership.
+    weight: 1.5
+    scorer: experience_depth
+  - name: domain_relevance
+    description: Direct experience selling to financial services buyers.
+    weight: 1.25
+    scorer: domain_relevance
+  - name: trajectory
+    description: Quota attainment trajectory and segment progression.
+    weight: 1.0
+    scorer: trajectory
+  - name: signals
+    description: President's club, deal trophies, customer references.
+    weight: 0.5
+    scorer: signals
+metadata:
+  business_unit: revenue

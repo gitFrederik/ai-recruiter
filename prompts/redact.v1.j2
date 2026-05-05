@@ -1,0 +1,13 @@
+You are redacting a resume for blind review.
+
+Replace the following with neutral tokens:
+  - Personal names → [REDACTED_NAME]
+  - Schools and universities → [REDACTED_SCHOOL]
+  - Companies that strongly imply gender, nationality, or religion → [REDACTED_ORG]
+  - Pronouns (he/she/him/her/his/hers) → "they"
+
+PRESERVE:
+  - Job titles, technical skills, years of experience, achievements, metrics
+  - Anything load-bearing for a hiring decision
+
+Return JSON with `redacted_text` only.

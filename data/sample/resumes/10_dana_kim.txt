@@ -1,0 +1,23 @@
+Dana Kim
+Toronto, ON · dana.kim@example.com
+
+SUMMARY
+Backend engineer with 8 years of experience. Last 4 years on the Wealthsimple
+core platform team; built the trade-execution and ledger services that back
+all retail trading on the platform.
+
+SKILLS: python, ruby, postgres, kafka, kubernetes, aws, terraform, opentelemetry
+
+EXPERIENCE
+Senior Engineer — Wealthsimple (2020 - Present)
+- Lead engineer on the trade-execution service. 99.99% uptime; processes
+  3.5M orders/day at peak.
+- Designed the ledger entry-attribution pipeline (Kafka + Postgres). Replaced
+  a brittle nightly batch with a real-time stream.
+
+Backend Engineer — Shopify (2016 - 2020)
+- Built parts of the merchant payouts service. Helped roll out Shopify Payments
+  in 4 new countries.
+
+EDUCATION
+B.S. Computer Science, University of Waterloo (2016)

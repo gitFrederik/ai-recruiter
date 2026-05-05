@@ -1,0 +1,21 @@
+Priya Natarajan
+Austin, TX · priya.n@example.com · +1 (512) 555-0119
+
+SUMMARY
+Backend engineer with 7 years of experience in Python and distributed systems.
+Currently lead engineer on the orders service at a B2B fintech.
+
+SKILLS: python, postgres, redis, fastapi, kubernetes, aws, opentelemetry
+
+EXPERIENCE
+Lead Engineer — Modern Treasury (2020 - Present)
+- Built the orders state-machine service (Python + Postgres). 99.99% uptime over 18 months.
+- Drove the team's adoption of structured logging + OpenTelemetry; cut MTTR by 40%.
+- Wrote the on-call playbook the org now uses across 4 teams.
+
+Backend Engineer — Affirm (2017 - 2020)
+- Owned the merchant settlement service. 5x'd throughput in 2 quarters.
+
+EDUCATION
+M.S. Computer Engineering, UT Austin (2017)
+B.Tech IIT Madras (2015)
